@@ -469,9 +469,9 @@ export function OAuthCallbackPage() {
 export function FinancialSetupPage() {
   const { user, updateProfile, addToast } = useApp();
   const navigate = useNavigate();
-  const [incomeGoal, setIncomeGoal] = useState(String(user?.monthly_income_goal || 15000));
-  const [budgetLimit, setBudgetLimit] = useState(String(user?.monthly_budget_limit || 12000));
-  const [savingsTarget, setSavingsTarget] = useState(String(user?.savings_target || 3000));
+  const [incomeGoal, setIncomeGoal] = useState(String(user?.monthly_income_goal || 5000));
+  const [budgetLimit, setBudgetLimit] = useState(String(user?.monthly_budget_limit || 4000));
+  const [savingsTarget, setSavingsTarget] = useState(String(user?.savings_target || 1000));
   const [university, setUniversity] = useState(user?.university || '');
 
   const handleSave = async (e: React.FormEvent) => {
