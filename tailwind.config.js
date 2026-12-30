@@ -1,0 +1,72 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        ink: '#111111',
+        muted: '#737373',
+        subtle: '#F7F7F7',
+        border: '#EAEAEA',
+        accent: '#2563EB',
+        success: '#16A34A',
+        warning: '#F59E0B',
+        danger: '#DC2626',
+        // Semantic aliases preserved for compatibility
+        income: {
+          DEFAULT: '#16A34A',
+          soft: '#F0FDF4',
+        },
+        expense: {
+          DEFAULT: '#DC2626',
+          soft: '#FEF2F2',
+        },
+        light: {
+          primary: '#111111',
+          'on-primary': '#FFFFFF',
+          'primary-container': '#F2F2F2',
+          'on-primary-container': '#111111',
+          background: '#FFFFFF',
+          surface: '#FFFFFF',
+          'surface-container-lowest': '#FFFFFF',
+          'surface-container-low': '#F7F7F7',
+          'surface-container': '#EAEAEA',
+          'on-surface': '#111111',
+          'on-surface-variant': '#737373',
+          outline: '#737373',
+          'outline-variant': '#EAEAEA',
+        },
+        dark: {
+          primary: '#FFFFFF',
+          'on-primary': '#111111',
+          'primary-container': '#262626',
+          background: '#0A0A0A',
+          surface: '#0A0A0A',
+          'surface-container-lowest': '#111111',
+          'surface-container-low': '#171717',
+          'surface-container': '#262626',
+          'on-surface': '#FAFAFA',
+          'on-surface-variant': '#A3A3A3',
+          'outline-variant': '#262626',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        headline: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        body: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        label: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+      borderRadius: {
+        sm: '6px',
+        DEFAULT: '10px',
+        md: '12px',
+        lg: '16px',
+        xl: '20px',
+        full: '9999px',
+      },
+    },
+  },
+  plugins: [],
+};
